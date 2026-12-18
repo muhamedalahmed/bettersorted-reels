@@ -267,3 +267,9 @@ datum,kanal,uhrzeit,format,serie,reel_id,titel,hook_typ,thema,video_datei,status
 24.11.2026,instagram,14:00,foto-karussell,event,barcamp-hgw-rueckblick,Von Schwerin nach Greifswald,erlebnis,Event-Rückblick AI-Barcamp Greifswald,media/2026-11-24-barcamp-hgw-rueckblick/,geplant
 24.11.2026,facebook,14:00,foto-karussell,event,barcamp-hgw-rueckblick,Von Schwerin nach Greifswald,erlebnis,Event-Rückblick AI-Barcamp Greifswald,media/2026-11-24-barcamp-hgw-rueckblick/,geplant
 24.11.2026,youtube,18:00,short,event,barcamp-hgw-rueckblick,KI zum Anfassen beim AI-Barcamp Greifswald,erlebnis,Event-Rückblick AI-Barcamp Greifswald,media/2026-11-24-barcamp-hgw-rueckblick/short.mp4,geplant
+18.12.2026,linkedin,19:38,bild,aktuelles,mistral5,Mistral 5 ist da,aussage,Mistral 5 Nano/Flash (Open Weights),KI-Bild ElevenLabs (GPT Image 2.5),veröffentlicht
+18.12.2026,linkedin-page,19:38,bild,aktuelles,mistral5,Europas KI holt auf,aussage,Mistral 5 Nano/Flash (Open Weights),KI-Bild ElevenLabs (GPT Image 2.5),veröffentlicht
+18.12.2026,gmb,19:38,bild,aktuelles,mistral5,Europas KI holt auf,aussage,Mistral 5 Nano/Flash (Open Weights),KI-Bild ElevenLabs (GPT Image 2.5),veröffentlicht
+18.12.2026,instagram,19:40,bild,aktuelles,mistral5,Europas KI holt auf,aussage,Mistral 5 Nano/Flash (Open Weights),KI-Bild ElevenLabs (GPT Image 2.5) mit KI-Label,veröffentlicht
+18.12.2026,facebook,19:40,bild,aktuelles,mistral5,Europas KI holt auf,aussage,Mistral 5 Nano/Flash (Open Weights),KI-Bild ElevenLabs (GPT Image 2.5) mit KI-Label,veröffentlicht
+18.12.2026,youtube,20:05,short,aktuelles,mistral5,Europas KI holt auf: Mistral 5 kurz erklärt,aussage,Mistral 5 Nano/Flash (Open Weights),media/2026-12-18-mistral5-short/short.mp4,veröffentlicht
