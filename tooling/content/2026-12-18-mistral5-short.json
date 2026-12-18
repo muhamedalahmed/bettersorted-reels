@@ -1,0 +1,47 @@
+{
+  "slug": "mistral5-short",
+  "format": "story",
+  "slides": [
+    {
+      "type": "cover",
+      "theme": "light",
+      "tag": "NEU AM 17. DEZEMBER",
+      "title": "Europas KI [holt auf]",
+      "sub": "Mistral 5 kurz erklärt →"
+    },
+    {
+      "type": "list",
+      "theme": "light",
+      "eyebrow": "DAS IST NEU",
+      "title": "Zwei offene Modelle aus Paris",
+      "items": [
+        "Mistral 5 Flash – das starke Modell",
+        "Mistral 5 Nano – läuft auf einer einzigen Server-GPU",
+        "Open Weights: Du kannst sie selbst hosten"
+      ]
+    },
+    {
+      "type": "stat",
+      "theme": "light",
+      "value": "40,4",
+      "label": "Punkte im Artificial Analysis Index – laut Mistral gleichauf mit DeepSeek (40,6)."
+    },
+    {
+      "type": "versus",
+      "theme": "light",
+      "title": "Ehrlich eingeordnet",
+      "before": "Noch Preview, Benchmarks vom Hersteller",
+      "after_label": "ABER",
+      "after": "Starke KI, bei der deine Daten in der EU bleiben",
+      "before_label": "DER HAKEN"
+    },
+    {
+      "type": "cta",
+      "theme": "light",
+      "badge": "Bis zu 80 % gefördert",
+      "title": "KI [sicher] im Betrieb einführen?",
+      "sub": "Kostenloses Erstgespräch: Wir zeigen dir, was offene Modelle für deinen Betrieb bedeuten.",
+      "button": "bettersorted.de"
+    }
+  ]
+}
