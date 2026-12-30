@@ -300,3 +300,13 @@ datum,kanal,uhrzeit,format,serie,reel_id,titel,hook_typ,thema,video_datei,status
 31.12.2026,facebook-automaisa-office,15:00,reel,event,guten-rutsch-2027,Guten Rutsch ins Jahr 2027!,erlebnis,Neujahrsgruß Fensterscheibe,media/2026-12-31-guten-rutsch/guten-rutsch-bettersorted.mp4,geplant
 31.12.2026,youtube,15:00,short,event,guten-rutsch-2027,Guten Rutsch ins Jahr 2027!,erlebnis,Neujahrsgruß Fensterscheibe,media/2026-12-31-guten-rutsch/guten-rutsch-bettersorted.mp4,geplant
 31.12.2026,gmb,15:00,bild,event,guten-rutsch-2027,Guten Rutsch ins Jahr 2027!,erlebnis,Neujahrsgruß Fensterscheibe,media/2026-12-31-guten-rutsch/guten-rutsch.jpg,geplant
+01.01.2027,instagram,00:00,reel,event,happy-new-year-2027,Happy New Year!,aussage,Neujahrsgruß Glitzer,media/2027-01-01-happy-new-year/happy-new-year.mp4,geplant
+01.01.2027,instagram-automaisa-office,00:00,reel,event,happy-new-year-2027,Happy New Year!,aussage,Neujahrsgruß Glitzer,media/2027-01-01-happy-new-year/happy-new-year.mp4,geplant
+01.01.2027,facebook,00:00,reel,event,happy-new-year-2027,Happy New Year!,aussage,Neujahrsgruß Glitzer,media/2027-01-01-happy-new-year/happy-new-year.mp4,geplant
+01.01.2027,facebook-automaisa-office,00:00,reel,event,happy-new-year-2027,Happy New Year!,aussage,Neujahrsgruß Glitzer,media/2027-01-01-happy-new-year/happy-new-year.mp4,geplant
+01.01.2027,youtube,00:00,short,event,happy-new-year-2027,Happy New Year!,aussage,Neujahrsgruß Glitzer,media/2027-01-01-happy-new-year/happy-new-year.mp4,geplant
+01.01.2027,youtube-muhamed,00:00,short,event,happy-new-year-2027,Happy New Year!,aussage,Neujahrsgruß Glitzer,media/2027-01-01-happy-new-year/happy-new-year.mp4,geplant
+01.01.2027,linkedin,10:00,bild,event,happy-new-year-2027,Happy New Year!,aussage,Neujahrsgruß Glitzer,media/2027-01-01-happy-new-year/happy-new-year.jpg,geplant
+01.01.2027,linkedin-page,10:00,bild,event,happy-new-year-2027,Happy New Year!,aussage,Neujahrsgruß Glitzer,media/2027-01-01-happy-new-year/happy-new-year.jpg,geplant
+01.01.2027,linkedin-page-automaisa,10:00,bild,event,happy-new-year-2027,Happy New Year!,aussage,Neujahrsgruß Glitzer,media/2027-01-01-happy-new-year/happy-new-year.jpg,geplant
+01.01.2027,gmb,10:00,bild,event,happy-new-year-2027,Happy New Year!,aussage,Neujahrsgruß Glitzer,media/2027-01-01-happy-new-year/happy-new-year.jpg,geplant
